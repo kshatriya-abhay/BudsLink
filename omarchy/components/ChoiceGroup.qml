@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Pick-one-of-N chips, like the shell's ButtonGroup, but wrapping onto
@@ -12,7 +13,7 @@ Flow {
 
   property var options: []
   property string value: ""
-  property color foreground: Color.foreground
+  property color foreground: Commons.Color.foreground
   property string fontFamily: Style.font.family
   // Keyboard cursor: index of the chip to highlight, -1 for none.
   property int cursorIndex: -1

@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import "Model.js" as Model
 
 // Mounted once per shell session. Bar widgets are mounted once per monitor,
@@ -228,7 +229,7 @@ QtObject {
     // the content, so flatten it onto this to see it as on screen.
     function snapshot(path: string): string {
       root.snapshotRequested(path)
-      return String(Color.popups.background)
+      return String(Commons.Color.popups.background)
     }
     function status(): string {
       return JSON.stringify({ running: root.running, demo: root.demo,
