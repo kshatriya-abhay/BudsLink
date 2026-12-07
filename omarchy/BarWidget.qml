@@ -310,7 +310,7 @@ Panel {
             textFormat: Text.PlainText
             width: parent.width
             visible: !root.running
-            text: "The Omarchy Buds backend is not running. It needs /usr/bin/gjs (package gjs)."
+            text: "The Omarchy Buds backend is not running. It needs gjs: omarchy pkg add gjs"
             color: root.dim
             font.family: root.fontFamily
             font.pixelSize: Style.font.body

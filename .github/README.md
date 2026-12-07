@@ -17,10 +17,12 @@ settings, keybindings, troubleshooting and development.
 Review the code first: plugins run unsandboxed inside the shell. Then:
 
 ```bash
+omarchy pkg add gjs
 omarchy plugin add https://github.com/kshatriya-abhay/BudsLink --enable
 ```
 
-Requires `gjs` (installed on stock Omarchy) and BlueZ, with your earbuds paired as usual.
+`gjs` runs the plugin's background process; stock Omarchy no longer ships it. Also requires BlueZ,
+with your earbuds paired as usual.
 Updates: `omarchy plugin update kshatriya-abhay.buds`.
 
 ## Remove

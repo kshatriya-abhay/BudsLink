@@ -28,8 +28,8 @@ repository root; the device code is BudsLink's (`src/`), run without its GTK win
 ## Requirements
 
 - Omarchy 4 (the Quickshell-based `omarchy-shell`).
-- `gjs`: installed on stock Omarchy (it comes with `sushi`). If it's missing, the panel says so:
-  `omarchy pkg add gjs`.
+- `gjs`, which runs the background process: `omarchy pkg add gjs`. Stock Omarchy shipped it
+  until December 2026 (it came with `sushi`), but newer installs don't have it.
 - BlueZ, with your earbuds paired as usual (the Bluetooth menu or `bluetoothctl`). This plugin
   doesn't pair devices.
 - Optional: `wpctl` (PipeWire), to start on the device that plays your audio.
@@ -40,6 +40,7 @@ Review the code first: plugins run unsandboxed inside the shell. Then add the re
 hosts this plugin:
 
 ```bash
+omarchy pkg add gjs
 omarchy plugin add <repository URL> --enable
 ```
 
